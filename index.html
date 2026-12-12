@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>海外国际账号</title>
+<style>
+  :root{
+    --bg: #eef1f6;
+    --card: #ffffff;
+    --text: #1f2329;
+    --sub: #8a919c;
+    --blue: #3370ff;
+    --blue-dark: #245bdb;
+    --line: #eceff4;
+  }
+  *{ box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body{ margin:0; padding:0; }
+  body{
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 18px;
+    background: radial-gradient(120% 80% at 50% 0%, #f6f8fc 0%, var(--bg) 55%, #e7ebf3 100%);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    color: var(--text);
+  }
+
+  .card{
+    width: 100%;
+    max-width: 420px;
+    background: var(--card);
+    border-radius: 22px;
+    padding: 34px 26px 28px;
+    box-shadow: 0 18px 40px -18px rgba(31, 45, 78, .22), 0 2px 8px rgba(31, 45, 78, .05);
+    text-align: center;
+    animation: rise .5s ease-out both;
+  }
+  @keyframes rise{
+    from{ opacity: 0; transform: translateY(14px); }
+    to{ opacity: 1; transform: none; }
+  }
+
+  .badge{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--blue);
+    background: #eef3ff;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+    letter-spacing: .3px;
+  }
+  .dot{
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--blue);
+    box-shadow: 0 0 0 3px rgba(51,112,255,.14);
+  }
+
+  h1{
+    font-size: 21px;
+    line-height: 1.45;
+    font-weight: 600;
+    margin: 0 0 12px;
+    letter-spacing: .2px;
+  }
+
+  .desc{
+    font-size: 14px;
+    line-height: 1.85;
+    color: #5c6470;
+    margin: 0 auto 22px;
+    max-width: 320px;
+  }
+
+  .divider{
+    height: 1px;
+    background: var(--line);
+    margin: 0 4px 20px;
+  }
+
+  /* 群号 / 关键信息行 */
+  .info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    font-size: 15px;
+  }
+  .info .label{ color: var(--sub); font-size: 13px; }
+  .info .value{
+    font-weight: 600;
+    font-size: 17px;
+    letter-spacing: .8px;
+    color: var(--text);
+    font-variant-numeric: tabular-nums;
+  }
+  .copy{
+    border: none;
+    background: #f2f5fb;
+    color: var(--blue);
+    font-size: 12px;
+    padding: 5px 11px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background .18s, transform .18s;
+  }
+  .copy:hover{ background: #e7eeff; }
+  .copy:active{ transform: scale(.95); }
+
+  .btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 15px 18px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, #4a83ff 0%, var(--blue) 100%);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: .5px;
+    box-shadow: 0 10px 22px -10px rgba(51,112,255,.85);
+    transition: transform .18s, box-shadow .18s, filter .18s;
+  }
+  .btn:hover{ filter: brightness(1.04); box-shadow: 0 14px 26px -10px rgba(51,112,255,.9); }
+  .btn:active{ transform: translateY(1px) scale(.995); }
+
+  .arrow{ font-size: 14px; opacity: .9; }
+
+  .tip{
+    margin: 20px 0 0;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #a3aab6;
+  }
+
+  @media (max-width: 360px){
+    h1{ font-size: 19px; }
+    .card{ padding: 28px 20px 24px; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ===== 卡片主体（改文字就改这里） ===== -->
+  <main class="card">
+
+    <div class="badge"><span class="dot"></span><span>入口页</span></div>
+
+    <h1>海外国际账号</h1>
+
+    <p class="desc">咸鱼/淘宝/抖音/，非最终价格，介意请申请退谢谢
+    能找到我们，就一定有你需要的
+    千万别在咸鱼.淘宝.抖音 提问，敏感话题，感谢理解，咸鱼上面很多无法回复的，所以无人工，还请理解</p>
+
+    <div class="divider"></div>
+
+    <div class="info">
+      <span class="label">群号</span>
+      <span class="value" id="groupNo">62049640</span>
+      <button class="copy" id="copyBtn">复制</button>
+    </div>
+
+    <a class="btn" id="jumpBtn" href="https://qm.qq.com/q/62049640" target="_blank" rel="noopener">
+      <span>点我加群</span><span class="arrow">→</span>
+    </a>
+
+    <p class="tip">点按钮会跳转到加群页面，加群前请先看清群公告</p>
+
+  </main>
+
+<script>
+  // 复制群号
+  var copyBtn = document.getElementById('copyBtn');
+  var groupText = document.getElementById('groupNo').innerText;
+  copyBtn.addEventListener('click', function(){
+    var raw = groupText.replace(/\s/g, '');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(raw).then(function(){ done(); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = raw;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch(e) {}
+      document.body.removeChild(ta);
+    }
+    function done(){
+      var old = copyBtn.innerText;
+      copyBtn.innerText = '已复制';
+      setTimeout(function(){ copyBtn.innerText = old; }, 1500);
+    }
+  });
+
+  // 群号变化时同步按钮链接（QQ 加群链接）
+  var jumpBtn = document.getElementById('jumpBtn');
+  var raw = groupText.replace(/\s/g, '');
+  if (raw) jumpBtn.href = 'http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=IFAhiz27rdMmh9dhLrqD254uXF1iYumk&authKey=W4VUdpJosp4rS8aMUOI74Aht5VU0CIvSmWYzymrCHMa7K6nKbE%2FbtRvPa3XT0MXd&noverify=0&group_code=62049640' + raw;
+</script>
+</body>
+</html>
